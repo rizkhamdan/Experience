@@ -1,5 +1,6 @@
 // EXPERIENCE
 // 14:12 14/12/2026
+// Author: RIZK | Written manually without AI assistance.
 
 #pragma once
 
