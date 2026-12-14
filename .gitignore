@@ -1,5 +1,6 @@
 .deve_rizk_info
 
 *.exe
+!build/experience.exe
 
 .vscode
