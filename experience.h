@@ -32,10 +32,49 @@ class Try {
 			for (size_t r = 0; r < count; r++) {
 				cout << names[r] << " - " << notes[r] << " HZ" << endl;
 				Beep(notes[r], 400);
-				Sleep(100);
+				Sleep(400);
 			}
 
-			Sleep(2500);
 			cout << endl << "\t READY !";
+			Sleep(4000);
+		}
+};
+
+class Experience {
+	public:
+		Experience() {
+			clear();
+
+			cout << "####### EXPERIENCE #######";
+			cout << endl << endl;
+
+			vector<int> notes = {
+				// F#m
+				440, 554, 440, 554, 440, 587, 440, 554,
+				// A
+				440, 554, 440, 554, 440, 587, 440, 554,
+				// C#m
+				415, 554, 415, 554, 415, 587, 415, 554,
+				// D + end
+				370, 587, 370, 494, 370, 554, 370, 587, 554
+			};
+
+			const vector<string> names = {
+				"La4 (A4)", "Do#5 (C#5)", "La4 (A4)", "Do#5 (C#5)", "La4 (A4)", "Re5 (D5)", "La4 (A4)", "Do#5 (C#5)",
+				"La4 (A4)", "Do#5 (C#5)", "La4 (A4)", "Do#5 (C#5)", "La4 (A4)", "Re5 (D5)", "La4 (A4)", "Do#5 (C#5)",
+				"Sol#4 (G#4)", "Do#5 (C#5)", "Sol#4 (G#4)", "Do#5 (C#5)", "Sol#4 (G#4)", "Re5 (D5)", "Sol#4 (G#4)", "Do#5 (C#5)",
+				"Fa#4 (F#4)", "Re5 (D5)", "Fa#4 (F#4)", "Si4 (B4)", "Fa#4 (F#4)", "Do#5 (C#5)", "Fa#4 (F#4)", "Re5 (D5)", "Do#5 (C#5)"
+			};
+
+			size_t count = notes.size();
+			for (size_t r = 0; r < count; r++) {
+				cout << names[r] << " - " << notes[r] << "HZ" << endl;
+				int duration = (r == count - 1) ? 550 : 180;
+				Beep(notes[r], duration);
+				Sleep(700);
+			}
+
+			Sleep(600);
+			cout << endl << "\t DONE !";
 		}
 };
